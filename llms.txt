@@ -1,0 +1,19 @@
+# Lixul
+
+> Lixul (lixul.com) is the home of the consumer apps made by Qbatch LLC. Each app processes photos and documents on the device, needs no account and has no subscription.
+
+Qbatch LLC's App Store developer page: https://apps.apple.com/us/developer/qbatch/id6831075124
+
+## Apps
+
+- [Passport Photo Fit](https://passportphotofit.lixul.com/): passport, visa and ID photos at home, for iPhone, iPad and Mac. Pick the document, take a photo; the app sets the size, background and head position, then checks the result before you save or print it. Site has a photo-size guide per document and country. App Store: https://apps.apple.com/app/id6831625687
+- [PaperTidy](https://papertidy.lixul.com/): document scanner for iPhone and iPad. Scan paper to a searchable PDF, black out private details, sign, lock with a password or make the file smaller. Every feature is included, with no watermark. App Store: https://apps.apple.com/app/id6831075122
+- [Litenly](https://litenly.lixul.com/): makes a photo, video or PDF smaller to fit a size limit (for example "under 50 KB"), on iPhone and HarmonyOS. You see the result before you save. App Store: https://apps.apple.com/app/id6839120950
+- [Witlet](https://witlet.lixul.com/): private AI assistant that runs on a Mac. Chat, ask about your PDFs and folders, and get meeting notes; works offline after one model download. Mac App Store: https://apps.apple.com/app/id6839100488
+
+## Each app's own summary for language models
+
+- https://passportphotofit.lixul.com/llms.txt
+- https://papertidy.lixul.com/llms.txt
+- https://litenly.lixul.com/llms.txt
+- https://witlet.lixul.com/llms.txt
